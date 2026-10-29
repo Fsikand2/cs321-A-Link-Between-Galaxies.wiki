@@ -24,7 +24,7 @@ These controls are proposed and pending team review.
 
 ## Explore a planet and unlock a dungeon route - Samay
 
-Related user story: [Issue #2](https://github.com/Fsikand2/cs321-A-Link-Between-Galaxies/issues/20)
+Related user story: [Issue #20](https://github.com/Fsikand2/cs321-A-Link-Between-Galaxies/issues/20)
 
 ### Storyboard
 
